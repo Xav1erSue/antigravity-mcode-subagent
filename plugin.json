@@ -1,0 +1,13 @@
+{
+  "name": "mcode-subagent",
+  "displayName": "MiniMax Code Subagent",
+  "version": "0.1.0",
+  "homepage": "https://github.com/Xav1erSue/antigravity-mcode-subagent",
+  "repository": "https://github.com/Xav1erSue/antigravity-mcode-subagent",
+  "description": "Delegate independent coding, review, and codebase research tasks to MiniMax Code (mcode) via a thin native Antigravity subagent wrapper.",
+  "suggestedPrompts": [
+    "Check my local MiniMax Code (mcode) installation and version",
+    "Delegate this module implementation to mcode-worker with DeepSeek-Flash and run tests",
+    "Use mcode-worker with MiniMax-M4 to build this interactive frontend component"
+  ]
+}
